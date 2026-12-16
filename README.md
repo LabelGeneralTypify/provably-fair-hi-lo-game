@@ -122,7 +122,7 @@ print(card("hilo-reference-server-seed", "hilo-reference-client-seed", 2, 0))  #
 
 The 52-way split of a 32-bit word is not perfectly even. 2^32 leaves a remainder of 48 when divided by 52, so 48 cards come up from 82,595,525 words and 4 cards from 82,595,524, about one part in eighty million. The test suite counts this exactly.
 
-This layout is the common HMAC-SHA256 scheme written out for hi-lo. A specific site may order the message, the bytes or the cards differently, and its multiplier and edge may differ from the 1% used here. A site that does not publish its formula cannot be verified, whatever it calls itself. The [provably fair explainer](https://labelgeneraltypify.github.io/provably-fair-guide/how-provably-fair-works/?utm_source=github&utm_medium=readme&utm_campaign=labelgeneraltypify) walks through commit, bet and reveal with a worked round.
+This layout is the common HMAC-SHA256 scheme written out for hi-lo. A specific site may order the message, the bytes or the cards differently, and its multiplier and edge may differ from the 1% used here. A site that does not publish its formula cannot be verified, whatever it calls itself. The [provably fair explainer](https://labelgeneraltypify.github.io/provably-fair-guide/how-provably-fair-works/?utm_source=github&utm_medium=readme&utm_campaign=labelgeneraltypify) walks through commit, bet and reveal with a worked round. The [provably fair hi-lo guide](https://labelgeneraltypify.github.io/provably-fair-guide/provably-fair-hi-lo/?utm_source=github&utm_medium=readme&utm_campaign=labelgeneraltypify) covers card odds, multipliers and seed verification for hi-lo in plain words.
 
 ## Run the terminal game
 

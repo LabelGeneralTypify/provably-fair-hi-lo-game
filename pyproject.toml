@@ -1,0 +1,13 @@
+[project]
+name = "provably-fair-hi-lo-game"
+version = "1.0.0"
+description = "Provably fair hi-lo game: card-by-card odds, house edge and round verification."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+hilo = "hilo.cli:main"
+
+[tool.setuptools]
+packages = ["hilo"]
